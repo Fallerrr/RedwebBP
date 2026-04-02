@@ -1,0 +1,20 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.4.7a-reviewed2",
+  "FriendlyName": "Redweb Blueprint Sockets (UE4.7)",
+  "Description": "UE4.7-oriented Blueprint-friendly Redweb WebSocket client. Self-contained Windows ws:// client for route-based Redweb servers.",
+  "Category": "Networking",
+  "CreatedBy": "OpenAI for Magni Software Solutions",
+  "CreatedByURL": "https://magnisolution.com",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "RedwebBP",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

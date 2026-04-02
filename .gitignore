@@ -1,0 +1,53 @@
+# Unreal Engine plugin generated output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Logs and crash dumps
+*.log
+*.dmp
+*.stackdump
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# Generated project files
+*.sln
+*.xcodeproj
+*.xcworkspace
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Build system / compiler leftovers
+obj/
+bin/
+ipch/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Packaging / archive output
+dist/
+package/
+artifacts/
+*.zip
+*.7z
+
+# Local environment files
+.env
+.env.*
